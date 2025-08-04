@@ -1,0 +1,181 @@
+.frame-child {
+  	position: absolute;
+  	top: 621.08px;
+  	left: -533px;
+  	border-radius: 22px 298.61px 6px 6px;
+  	background: linear-gradient(0deg, #c66cd2, #eeebd1);
+  	width: 933.9px;
+  	height: 1148.9px;
+  	transform:  rotate(40deg);
+  	transform-origin: 0 0;
+}
+.battery {
+  	position: absolute;
+  	top: 661px;
+  	left: 364px;
+  	width: 32px;
+  	height: 32px;
+  	overflow: hidden;
+}
+.icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* ensure scaling inside container */
+}
+.battery-charging {
+  position: absolute;
+  top: 12px;          /* align nicely at top */
+  right: 30px;        /* adjust so it's near RSS but not overlapping */
+  width: 24px;        /* make icon size consistent */
+  height: 24px;
+  overflow: hidden;
+}
+.div {
+  	position: absolute;
+  	top: 18px;
+  	left: 23px;
+  	font-weight: 500;
+  	font-family: 'Instrument Sans';
+  	color: #000;
+  	display: inline-block;
+  	width: 60px;
+  	height: 32px;
+}
+.rss-icon {
+  position: absolute;
+  top: 12px;          
+  right: 70px;        /* position to the left of battery icon */
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  overflow: hidden;
+}
+.green-apple-icon {
+  	position: absolute;
+  	top: 37px;
+  	left: 295px;
+  	border-radius: 50%;
+  	width: 308px;
+  	height: 282px;
+  	object-fit: cover;
+}
+.frame-item {
+  position: absolute;
+  top: 55px;          
+  left: 50px;         
+  width: 280px;       
+  height: auto;       
+  object-fit: contain;
+  transform: scaleX(-1); 
+}
+.frame-inner {
+  	position: absolute;
+  	top: 500px;
+  	left: 128px;
+  	width: 404px;
+  	height: 492px;
+  	object-fit: contain;
+}
+.rectangle-div {
+  	position: absolute;
+  	top: 281px;
+  	left: calc(50% - 157px);
+  	box-shadow: 0px 25px 50px rgba(0, 0, 0, 0.25);
+  	border-radius: 44px;
+  	background-color: #fff;
+  	border: 1px solid #fff;
+  	box-sizing: border-box;
+  	width: 298px;
+  	height: 475px;
+}
+.rectangle {
+  	position: absolute;
+  	top: calc(50% - 109px);
+  	left: calc(50% - 143px);
+  	border-radius: 40px;
+  	background-color: #eeebd1;
+  	width: 271px;
+  	height: 54px;
+}
+.rectangle1 {
+  	position: absolute;
+  	top: calc(50% - 36px);
+  	left: calc(50% - 143px);
+  	border-radius: 40px;
+  	background-color: #eeebd1;
+  	width: 271px;
+  	height: 54px;
+}
+.email {
+  	position: absolute;
+  	top: 443px;
+  	left: 95px;
+}
+.rectangle2 {
+  	position: absolute;
+  	top: calc(50% + 37px);
+  	left: calc(50% - 143px);
+  	border-radius: 40px;
+  	background-color: #eeebd1;
+  	width: 271px;
+  	height: 54px;
+}
+.dob {
+  	position: absolute;
+  	top: 512px;
+  	left: 95px;
+  	color: rgba(0, 0, 0, 0.27);
+}
+.rectangle3 {
+  	position: absolute;
+  	top: calc(50% + 126px);
+  	left: calc(50% - 140px);
+  	border-radius: 40px;
+  	background-color: #eeebd1;
+  	width: 271px;
+  	height: 54px;
+}
+.create-password {
+  	position: absolute;
+  	top: 607px;
+  	left: 86px;
+  	color: rgba(0, 0, 0, 0.3);
+}
+.rectangle4 {
+  	position: absolute;
+  	top: calc(50% + 214px);
+  	left: calc(50% - 140px);
+  	border-radius: 40px;
+  	background-color: #eeebd1;
+  	width: 271px;
+  	height: 54px;
+}
+.first-name {
+  	position: absolute;
+  	top: 369px;
+  	left: 95px;
+}
+.confirm-password {
+  	position: absolute;
+  	top: 692px;
+  	left: 86px;
+}
+.sign-up {
+  	position: absolute;
+  	top: 313px;
+  	left: 86px;
+  	font-size: 24px;
+  	line-height: 12px;
+  	color: #000;
+}
+.frame {
+  	width: 100%;
+  	position: relative;
+  	background: linear-gradient(196.47deg, #ecb5f3, #b4af86);
+  	height: 926px;
+  	overflow: hidden;
+  	text-align: center;
+  	font-size: 20px;
+  	color: rgba(0, 0, 0, 0.25);
+  	font-family: Lato;
+}
